@@ -36,7 +36,7 @@ black = "^23.12.1"
 pytest = "^7.4.4"
 nbmake = "^1.4.6"
 umbridge = "^1.2.4"
-ray = "<2.51.0"
+ray = "<2.53.0"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
